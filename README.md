@@ -1,3 +1,4 @@
+```text
 The code prints the nth term for the given value of 'n', AP series , AP sum using for loop and cross checks sum AP sum using the formula 'Sn = n * (2*a + (n-1) * d)/2.0' and again prints AP sum.
 
 
