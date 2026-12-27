@@ -4,7 +4,7 @@ The code prints the nth term for the given value of 'n', AP series , AP sum usin
 
 Sample input and output 1:
 
-Input:
+Input:\n
 0                   // 0 is first term of series.
 3                   // 3 is common difference.
 6                   // 6 is number of terms in an AP.
